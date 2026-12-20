@@ -18,7 +18,7 @@ const profile = {
   name: 'Safeen Ahmed',
   email: 'safeenahmed81@gmail.com',
   github: 'https://github.com/Safeen-Ahmed',
-  linkedin: 'https://www.linkedin.com/in/safeenahmed/',
+  linkedin: 'https://www.linkedin.com/in/safeen-ahmed/',
   resume: '/Safeen-Ahmed-Resume.pdf'
 }
 
