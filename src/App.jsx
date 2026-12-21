@@ -67,7 +67,7 @@ const projects = [
       'Python', 'Pandas', 'SQL',
       'Power BI', 'DAX', 'SQLite'
     ],
-    github: 'https://github.com/Safeen-Ahmed'
+    github: 'https://github.com/Safeen-Ahmed/ecommerce-sales-analytics'
   },
   {
     title: 'ZYN Culture',
