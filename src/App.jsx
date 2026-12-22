@@ -33,23 +33,24 @@ const navLinks = [
 ]
 
 const projects = [
-  {
-    title: 'OpsPilot AI',
-    category: 'Agentic AI & Automation',
-    images: ['/projects/opspilot.png'],
+    {
+    title: 'FinSight – Financial Budgeting & Forecasting',
+    category: 'Financial Analytics & Business Intelligence',
+    images: ['/projects/finsight.png'],
     description:
-      'An AI-powered IT incident investigation assistant that analyses application logs, identifies probable root causes and generates structured incident reports.',
+      'An interactive financial analytics dashboard built using Microsoft Excel to analyse historical financial performance, evaluate budget variances and forecast future revenue and expenses through scenario modelling.',
     highlights: [
-      '4 AI investigation tools',
-      'Automated 30-second log monitoring',
-      '12 passing automated tests',
-      'Interactive incident analytics dashboard'
+      '36 months of historical financial analysis',
+      '12-month ETS revenue and expense forecasting',
+      'Best, base and worst-case scenario modelling',
+      'Interactive dashboard with KPI cards and slicers'
     ],
     technologies: [
-      'Python', 'LangChain', 'Gemini',
-      'Streamlit', 'SQLite', 'Pytest'
+      'Microsoft Excel', 'Power Query',
+      'PivotTables', 'ETS Forecasting',
+      'Financial Modelling'
     ],
-    github: 'https://github.com/Safeen-Ahmed/OpsPilot-AI'
+    github: 'https://github.com/Safeen-Ahmed/FinSight-Financial-Budgeting-Forecasting'
   },
   {
     title: 'E-Commerce Sales & Customer Analytics',
