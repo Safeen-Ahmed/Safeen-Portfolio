@@ -33,23 +33,41 @@ const navLinks = [
 ]
 
 const projects = [
-      {
-    title: 'MeterLog – Electricity Consumption Tracker',
-    category: 'Android Application Development',
-    images: ['/projects/meterlog.png'],
+  {
+    title: 'OpsPilot AI',
+    category: 'Agentic AI & Automation',
+    images: ['/projects/opspilot.png'],
     description:
-      'A native Android application developed using Kotlin and XML to calculate electricity consumption, validate meter readings and store data locally, with built-in Activity lifecycle monitoring.',
+      'An incident investigation assistant that monitors application logs and turns recurring errors into reports for human review.',
     highlights: [
-      'Electricity consumption calculation in kWh',
-      'Real-time input validation',
-      'Offline storage using SharedPreferences',
-      'Android Activity lifecycle monitoring'
+      'Detects new failures and groups recurring errors',
+      'Links probable causes to evidence from the logs',
+      'Suggests investigation steps for each incident',
+      'Tracks incident history and severity in a Streamlit dashboard'
     ],
     technologies: [
-      'Kotlin', 'XML', 'Android SDK',
-      'Gradle', 'SharedPreferences', 'ADB'
+      'Python', 'LangChain', 'Gemini',
+      'Streamlit', 'SQLite', 'Pytest'
     ],
-    github: 'https://github.com/Safeen-Ahmed/MeterLog'
+    github: 'https://github.com/Safeen-Ahmed/OpsPilot-AI'
+  },
+  {
+    title: 'FinSight – Financial Budgeting & Forecasting',
+    category: 'Financial Analytics & Business Intelligence',
+    images: ['/projects/finsight.png'],
+    description:
+      'An Excel dashboard that compares budgets with actual results and explores how changes in revenue and expenses affect operating profit.',
+    highlights: [
+      'Analysed 36 months of revenue and expenses',
+      'Forecast 12 months of revenue and expenses using ETS',
+      'Compared best, base and worst cases against break-even targets',
+      'Added department, quarter and year filters for expense analysis'
+    ],
+    technologies: [
+      'Microsoft Excel', 'Power Query', 'PivotTables',
+      'ETS Forecasting', 'Financial Modelling'
+    ],
+    github: 'https://github.com/Safeen-Ahmed/FinSight-Financial-Budgeting-Forecasting'
   },
   {
     title: 'E-Commerce Sales & Customer Analytics',
@@ -380,7 +398,7 @@ function App() {
             <div className="about-stats">
               {[
                 ['8.4', 'Academic CGPA'],
-                ['3', 'Featured Projects'],
+                [projects.length, 'Featured Projects'],
                 ['2', 'Technical Internships'],
                 ['2026', 'Engineering Batch']
               ].map(([value, label]) => (
