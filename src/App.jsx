@@ -33,24 +33,23 @@ const navLinks = [
 ]
 
 const projects = [
-    {
-    title: 'FinSight – Financial Budgeting & Forecasting',
-    category: 'Financial Analytics & Business Intelligence',
-    images: ['/projects/finsight.png'],
+      {
+    title: 'MeterLog – Electricity Consumption Tracker',
+    category: 'Android Application Development',
+    images: ['/projects/meterlog.png'],
     description:
-      'An interactive financial analytics dashboard built using Microsoft Excel to analyse historical financial performance, evaluate budget variances and forecast future revenue and expenses through scenario modelling.',
+      'A native Android application developed using Kotlin and XML to calculate electricity consumption, validate meter readings and store data locally, with built-in Activity lifecycle monitoring.',
     highlights: [
-      '36 months of historical financial analysis',
-      '12-month ETS revenue and expense forecasting',
-      'Best, base and worst-case scenario modelling',
-      'Interactive dashboard with KPI cards and slicers'
+      'Electricity consumption calculation in kWh',
+      'Real-time input validation',
+      'Offline storage using SharedPreferences',
+      'Android Activity lifecycle monitoring'
     ],
     technologies: [
-      'Microsoft Excel', 'Power Query',
-      'PivotTables', 'ETS Forecasting',
-      'Financial Modelling'
+      'Kotlin', 'XML', 'Android SDK',
+      'Gradle', 'SharedPreferences', 'ADB'
     ],
-    github: 'https://github.com/Safeen-Ahmed/FinSight-Financial-Budgeting-Forecasting'
+    github: 'https://github.com/Safeen-Ahmed/MeterLog'
   },
   {
     title: 'E-Commerce Sales & Customer Analytics',
